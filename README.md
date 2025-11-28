@@ -1,1 +1,1 @@
-"Documentaci¢n r pida: pr ctica ramas" 
+"Documentacion r pida: pr ctica ramas" 
